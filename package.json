@@ -1,0 +1,27 @@
+{
+  "name": "gym-builder-ui",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "copy": "node scripts/copy-dist.js",
+    "publish": "npm run build && npm run copy",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.2",
+    "@vitejs/plugin-react": "^5.1.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.4.2",
+    "axios": "^1.13.2",
+    "react-dom": "^19.2.1",
+    "three": "^0.181.2",
+    "zustand": "^5.0.9"
+  }
+}
